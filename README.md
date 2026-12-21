@@ -50,3 +50,7 @@ Programmation SAS, statistiques inférentielles, traitement de données, modéli
 ## Auteur
 
 Christian BOBETH — Étudiant en Bachelor Data Science
+
+## Visualisation des résultats
+![Visualisations statistiques SAS](visualisations_sas.png)
+[Consulter le rapport d'analyse complet](rapport_analyse.pdf)
